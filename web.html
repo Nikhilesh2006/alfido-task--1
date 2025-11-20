@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikhilesh – Personal Portfolio</title>
+
+    <!-- Google Font: Orbitron (display, rare/futuristic) -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- Internal CSS -->
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Orbitron', "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(135deg, #0f2027 0%, #2c5364 100%);
+            color: #eef6f6;
+        }
+
+        .container {
+            width: 92%;
+            max-width: 850px;
+            background: #fff;
+            margin: 40px auto;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 36px;
+            margin: 0;
+            color: #222;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-size: 17px;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        /* FIXED PROFILE IMAGE */
+        .profile-container {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 4px solid #0a78ff;
+            margin: 20px auto;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .profile-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        .section {
+            margin-top: 30px;
+        }
+
+        .section-title {
+            font-size: 22px;
+            color: #0a78ff;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        p, li {
+            font-size: 18px;
+            line-height: 1.7;
+            color: #444;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        .btn {
+            display: block;
+            margin: 30px auto 10px auto;
+            padding: 12px 28px;
+            font-size: 18px;
+            background: #0a78ff;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #005bd1;
+        }
+
+        #msg {
+            text-align: center;
+            font-size: 18px;
+            color: green;
+            margin-top: 10px;
+        }
+
+        .project-box {
+            background: #f7f9fc;
+            padding: 15px;
+            border-left: 4px solid #0a78ff;
+            margin-bottom: 12px;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Nikhilesh</h1>
+    <p class="subtitle">Computer Science Engineering Student | Aspiring Web Developer</p>
+
+    <!-- CORRECTED PROFILE IMAGE -->
+    <div class="profile-container">
+        <img src="profile.jpg" alt="Profile Photo" class="profile-img">
+    </div>
+
+    <!-- ABOUT ME -->
+    <div class="section">
+        <div class="section-title">About Me</div>
+        <p>
+            Hello! I am <b>Nikhilesh</b>, a Computer Science Engineering student at Chennai Institute
+            of Technology. I am passionate about web development, programming, and creating clean,
+            modern interfaces.
+            <br><br>
+            I enjoy learning by building projects, exploring frontend frameworks, and improving my
+            problem-solving skills.
+        </p>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="section">
+        <div class="section-title">Technical Skills</div>
+        <ul>
+            <li><b>Frontend:</b> HTML, CSS, JavaScript</li>
+            <li><b>Backend Basics:</b> Python, Java</li>
+            <li><b>Tools:</b> VS Code, GitHub</li>
+            <li><b>Soft Skills:</b> Communication, teamwork, logic building</li>
+        </ul>
+    </div>
+
+    <!-- PROJECTS -->
+    <div class="section">
+        <div class="section-title">Projects</div>
+
+        <div class="project-box">
+            <b>Portfolio Webpage</b>
+            <p>A clean personal webpage created using HTML, CSS, and JavaScript.</p>
+        </div>
+
+        <div class="project-box">
+            <b>Python Mini Apps</b>
+            <p>Calculator, guessing game, and menu-driven apps built in Python.</p>
+        </div>
+
+        <div class="project-box">
+            <b>Simple Login Page</b>
+            <p>Designed a modern login UI using pure HTML & CSS.</p>
+        </div>
+    </div>
+
+    <!-- EDUCATION -->
+    <div class="section">
+        <div class="section-title">Education</div>
+        <p>
+            <b>B.E – Computer Science Engineering</b><br>
+            Chennai Institute of Technology (2nd Year)
+        </p>
+    </div>
+
+    <!-- HOBBIES -->
+    <div class="section">
+        <div class="section-title">Hobbies & Interests</div>
+        <ul>
+            <li>Coding & Web Development</li>
+            <li>Cricket (Huge MI & Bumrah fan)</li>
+            <li>Exploring new tech</li>
+            <li>Playing with my pets Maggie & Nila</li>
+        </ul>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="section">
+        <div class="section-title">Contact</div>
+        <p>Email: <b>nikhileshkp.cse2024@citchennai.net</b></p>
+        <p>Location: Chennai, India</p>
+    </div>
+
+    <button class="btn" onclick="showMessage()">Click Me</button>
+    <p id="msg"></p>
+
+</div>
+
+<!-- JavaScript -->
+<script>
+    function showMessage() {
+        document.getElementById("msg").innerText =
+            "Thank you for checking my portfolio! 😊";
+    }
+</script>
+
+</body>
+</html>
